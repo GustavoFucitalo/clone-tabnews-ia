@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "Implementação do https://tabnews.com.br para https://curso.dev utilizando agentes de IA",
   "scripts": {
-    "dev": "next dev"
+    "dev": "next dev",
+    "lint": "eslint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "keywords": [],
   "author": "",
@@ -13,5 +16,11 @@
     "react": "^19.3.1",
     "react-confetti": "^6.4.0",
     "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "3.10.1"
   }
 }

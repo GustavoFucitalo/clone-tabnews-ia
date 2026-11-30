@@ -51,10 +51,20 @@ export default function Home() {
     >
       <Confetti />
       <div style={{ maxWidth: "48rem" }}>
-        <h1 style={{ fontSize: "clamp(2rem, 6vw, 4rem)", textTransform: "uppercase" }}>
+        <h1
+          style={{
+            fontSize: "clamp(2rem, 6vw, 4rem)",
+            textTransform: "uppercase",
+          }}
+        >
           Em construção
         </h1>
-        <p style={{ fontSize: "clamp(1.125rem, 2.5vw, 1.5rem)", lineHeight: 1.5 }}>
+        <p
+          style={{
+            fontSize: "clamp(1.125rem, 2.5vw, 1.5rem)",
+            lineHeight: 1.5,
+          }}
+        >
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
           internet para quem trabalha com tecnologia e precisa consumir
           conteúdos com valor concreto

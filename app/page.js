@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import Confetti from "./confetti";
+import styles from "./page.module.css";
 
 const TOTAL_CONTENTS_URL =
   "https://www.tabnews.com.br/api/v1/contents?per_page=1&strategy=new";
@@ -75,7 +76,9 @@ export default function Home() {
           </Suspense>
         </p>
         <p>
-          <a href="https://www.tabnews.com.br">Acesse o TabNews oficial</a>
+          <a href="https://www.tabnews.com.br" className={styles.primaryButton}>
+            Acesse o TabNews oficial
+          </a>
         </p>
       </div>
     </main>

@@ -1,0 +1,28 @@
+/* Botão primário verde no estilo do Primer (design system usado pelo TabNews). */
+.primaryButton {
+  display: inline-block;
+  padding: 5px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #ffffff;
+  text-decoration: none;
+  background-color: #1f883d;
+  border: 1px solid rgba(31, 35, 40, 0.15);
+  border-radius: 6px;
+  box-shadow: 0 1px 0 rgba(31, 35, 40, 0.1);
+  transition: background-color 80ms cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.primaryButton:hover {
+  background-color: #1c8139;
+}
+
+.primaryButton:active {
+  background-color: #197935;
+}
+
+.primaryButton:focus-visible {
+  outline: 2px solid #0969da;
+  outline-offset: 2px;
+}

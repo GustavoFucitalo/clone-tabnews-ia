@@ -58,7 +58,7 @@ export default function Home() {
             textTransform: "uppercase",
           }}
         >
-          Em reforma
+          Em construção
         </h1>
         <p
           style={{
